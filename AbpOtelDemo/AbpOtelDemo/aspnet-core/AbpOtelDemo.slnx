@@ -1,0 +1,35 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AbpOtelDemo.Application.Contracts/AbpOtelDemo.Application.Contracts.csproj" />
+    <Project Path="src/AbpOtelDemo.Application/AbpOtelDemo.Application.csproj" />
+    <Project Path="src/AbpOtelDemo.AuthServer/AbpOtelDemo.AuthServer.csproj" />
+    <Project Path="src/AbpOtelDemo.Blazor.Client/AbpOtelDemo.Blazor.Client.csproj" />
+    <Project Path="src/AbpOtelDemo.Blazor.Server.Tiered/AbpOtelDemo.Blazor.Server.Tiered.csproj" />
+    <Project Path="src/AbpOtelDemo.Blazor.Server/AbpOtelDemo.Blazor.Server.csproj" />
+    <Project Path="src/AbpOtelDemo.Blazor.WebApp.Client/AbpOtelDemo.Blazor.WebApp.Client.csproj" />
+    <Project Path="src/AbpOtelDemo.Blazor.WebApp.Tiered.Client/AbpOtelDemo.Blazor.WebApp.Tiered.Client.csproj" />
+    <Project Path="src/AbpOtelDemo.Blazor.WebApp.Tiered/AbpOtelDemo.Blazor.WebApp.Tiered.csproj" />
+    <Project Path="src/AbpOtelDemo.Blazor.WebApp/AbpOtelDemo.Blazor.WebApp.csproj" />
+    <Project Path="src/AbpOtelDemo.Blazor/AbpOtelDemo.Blazor.csproj" />
+    <Project Path="src/AbpOtelDemo.DbMigrator/AbpOtelDemo.DbMigrator.csproj" />
+    <Project Path="src/AbpOtelDemo.Domain.Shared/AbpOtelDemo.Domain.Shared.csproj" />
+    <Project Path="src/AbpOtelDemo.Domain/AbpOtelDemo.Domain.csproj" />
+    <Project Path="src/AbpOtelDemo.EntityFrameworkCore/AbpOtelDemo.EntityFrameworkCore.csproj" />
+    <Project Path="src/AbpOtelDemo.HttpApi.Client/AbpOtelDemo.HttpApi.Client.csproj" />
+    <Project Path="src/AbpOtelDemo.HttpApi.Host/AbpOtelDemo.HttpApi.Host.csproj" />
+    <Project Path="src/AbpOtelDemo.HttpApi.Host/AbpOtelDemo.HttpApi.Host.csproj" />
+    <Project Path="src/AbpOtelDemo.HttpApi/AbpOtelDemo.HttpApi.csproj" />
+    <Project Path="src/AbpOtelDemo.MongoDB/AbpOtelDemo.MongoDB.csproj" />
+    <Project Path="src/AbpOtelDemo.Web.Host/AbpOtelDemo.Web.Host.csproj" />
+    <Project Path="src/AbpOtelDemo.Web/AbpOtelDemo.Web.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/AbpOtelDemo.Application.Tests/AbpOtelDemo.Application.Tests.csproj" />
+    <Project Path="test/AbpOtelDemo.Domain.Tests/AbpOtelDemo.Domain.Tests.csproj" />
+    <Project Path="test/AbpOtelDemo.EntityFrameworkCore.Tests/AbpOtelDemo.EntityFrameworkCore.Tests.csproj" />
+    <Project Path="test/AbpOtelDemo.HttpApi.Client.ConsoleTestApp/AbpOtelDemo.HttpApi.Client.ConsoleTestApp.csproj" />
+    <Project Path="test/AbpOtelDemo.MongoDB.Tests/AbpOtelDemo.MongoDB.Tests.csproj" />
+    <Project Path="test/AbpOtelDemo.TestBase/AbpOtelDemo.TestBase.csproj" />
+    <Project Path="test/AbpOtelDemo.Web.Tests/AbpOtelDemo.Web.Tests.csproj" />
+  </Folder>
+</Solution>

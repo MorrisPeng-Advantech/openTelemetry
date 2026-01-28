@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet --version:*)",
+      "Bash(docker:*)",
+      "Bash(abp:*)",
+      "Bash(cmd.exe /c \"dotnet --version\")",
+      "Bash(cmd.exe /c \"docker --version\")",
+      "Bash(powershell.exe -Command \"dotnet --version\")",
+      "Bash(powershell.exe -Command \"docker --version\")",
+      "Bash(powershell.exe -Command \"Get-Command dotnet -ErrorAction SilentlyContinue | Select-Object Source\")",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Program Files\\\\dotnet\\\\dotnet.exe'' --version\")",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Program Files\\\\Docker\\\\Docker\\\\resources\\\\bin\\\\docker.exe'' --version\")",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Program Files\\\\dotnet\\\\dotnet.exe'' --list-sdks\")",
+      "Bash(powershell.exe -Command \"Test-Path ''C:\\\\Program Files\\\\Docker\\\\Docker\\\\Docker Desktop.exe''\")",
+      "Bash(powershell.exe -Command \"Get-ChildItem ''C:\\\\Program Files\\\\Docker'' -ErrorAction SilentlyContinue\")",
+      "Bash(powershell.exe -Command:*)",
+      "Bash(\"/c/Program Files/dotnet/dotnet.exe\" --version)",
+      "Bash(\"/c/Program Files/dotnet/dotnet.exe\" --list-sdks)"
+    ]
+  }
+}
