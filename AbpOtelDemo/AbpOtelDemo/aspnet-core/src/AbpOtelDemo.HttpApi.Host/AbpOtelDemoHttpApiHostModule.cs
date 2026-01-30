@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Net.Http;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Cors;
 using Microsoft.AspNetCore.Extensions.DependencyInjection;
@@ -72,11 +73,29 @@ public class AbpOtelDemoHttpApiHostModule : AbpModule
         ConfigureVirtualFileSystem(context);
         ConfigureCors(context, configuration);
         ConfigureSwaggerServices(context, configuration);
+        ConfigureHttpClient(context);
         ConfigureOpenTelemetry(context);
+    }
+
+    private void ConfigureHttpClient(ServiceConfigurationContext context)
+    {
+        context.Services.AddHttpClient()
+            .ConfigureHttpClientDefaults(builder =>
+            {
+                builder.ConfigurePrimaryHttpMessageHandler(() =>
+                {
+                    return new HttpClientHandler
+                    {
+                        ServerCertificateCustomValidationCallback = (message, cert, chain, errors) => true
+                    };
+                });
+            });
     }
 
     private void ConfigureOpenTelemetry(ServiceConfigurationContext context)
     {
+        var configuration = context.Services.GetConfiguration();
+        
         context.Services.AddOpenTelemetry()
             .ConfigureResource(r => r.AddService("abp-otel-demo"))
             .WithTracing(tracing =>
@@ -84,6 +103,7 @@ public class AbpOtelDemoHttpApiHostModule : AbpModule
                 tracing
                     .AddAspNetCoreInstrumentation()
                     .AddHttpClientInstrumentation()
+                    .AddSource("AbpOtelDemo.CustomSpan")
                     .AddOtlpExporter(opt =>
                     {
                         opt.Endpoint = new Uri("http://localhost:4317");
