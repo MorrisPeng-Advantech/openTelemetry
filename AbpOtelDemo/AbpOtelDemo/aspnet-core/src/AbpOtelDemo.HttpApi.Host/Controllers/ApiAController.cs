@@ -29,7 +29,7 @@ public class ApiAController : AbpController
 
         try
         {
-            // API A 调用 API B
+            // API A calls API B
             var client = _httpClientFactory.CreateClient();
             var response = await client.GetAsync("https://localhost:44368/api/ApiB/process?userId=" + userId);
             

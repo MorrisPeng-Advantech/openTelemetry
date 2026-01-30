@@ -27,12 +27,12 @@ public class ApiBController : AbpController
     {
         _logger.LogInformation("API-B: Processing request for user {UserId}", userId);
 
-        // 模拟一些处理时间
+        // Simulate some processing time
         await Task.Delay(100);
 
         try
         {
-            // API B 调用 API C
+            // API B calls API C
             var client = _httpClientFactory.CreateClient();
             var response = await client.GetAsync("https://localhost:44368/api/ApiC/finalize?userId=" + userId);
             

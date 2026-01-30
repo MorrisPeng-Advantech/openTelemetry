@@ -22,7 +22,7 @@ public class ApiCController : AbpController
     {
         _logger.LogInformation("API-C: Finalizing request for user {UserId}", userId);
 
-        // 模拟数据库操作或其他处理
+        // Simulate database operation or other processing
         await Task.Delay(150);
 
         _logger.LogInformation("API-C: Request finalized successfully");
